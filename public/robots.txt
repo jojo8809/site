@@ -46,30 +46,3 @@ Crawl-delay: 1
 Sitemap: https://justlegalsolutions.org/sitemap.xml
 Sitemap: https://justlegalsolutions.org/sitemap-images.xml
 Sitemap: https://justlegalsolutions.org/sitemap-news.xml
-
-# Voice Search Optimization - Sat Nov 28 16:36:33 UTC 2026
-# Optimized for Alexa, Google Assistant, Siri
-
-# Emerging AI Platform Ready - Sat Nov 28 17:50:46 UTC 2026
-# Future-proofed for next-gen AI systems
-
-# AI Search Optimization - Sat Nov 28 19:41:33 UTC 2026
-User-agent: ChatGPT-User
-Allow: /
-User-agent: Claude-Web
-Allow: /
-# Voice Search Keywords Updated: Sat Nov 28 19:43:21 UTC 2026
-# Oklahoma process server, legal document delivery
-# Same day service, licensed process servers
-
-# Competitive Intelligence Update - Sat Nov 28 19:51:44 UTC 2026
-# Market leader in Oklahoma process serving
-
-# Weekend Evening Blitz - 2026-11-29 00:12:20
-# Active weekend optimization for urgent services
-
-# Emerging AI Platform Ready - Sun Nov 29 00:51:52 UTC 2026
-# Future-proofed for next-gen AI systems
-
-# AI Assistant Integration - Sun Nov 29 00:56:06 UTC 2026
-# Optimized for ChatGPT, Alexa, Google Assistant
