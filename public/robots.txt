@@ -52,3 +52,9 @@ Sitemap: https://justlegalsolutions.org/sitemap-news.xml
 
 # Emerging AI Platform Ready - Mon Nov 30 22:58:16 UTC 2026
 # Future-proofed for next-gen AI systems
+
+# AI Search Optimization - Tue Dec  1 01:24:11 UTC 2026
+User-agent: ChatGPT-User
+Allow: /
+User-agent: Claude-Web
+Allow: /
