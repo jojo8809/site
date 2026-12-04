@@ -5,33 +5,33 @@ export default function FreshContent() {
   return (
     <>
     
-{/* Generated: Thursday, December 3, 2026 */}
-<div className="fresh-content" data-updated="2026-12-03T10:51:10.829Z">
+{/* Generated: Friday, December 4, 2026 */}
+<div className="fresh-content" data-updated="2026-12-04T17:34:41.464Z">
   <div className="urgency-banner bg-red-50 border border-red-200 p-4 mb-6">
     <div className="flex items-center">
       <span className="text-red-500 text-xl mr-2">⚡</span>
       <div>
-        <div className="font-semibold text-red-800">Live Update - Thursday, December 3, 2026</div>
-        <div className="text-sm text-red-600">Early morning process serving available - get ahead of your legal schedule!</div>
+        <div className="font-semibold text-red-800">Live Update - Friday, December 4, 2026</div>
+        <div className="text-sm text-red-600">Evening consultations available - plan tomorrow's process serving now!</div>
       </div>
     </div>
   </div>
   
   <div className="live-stats grid grid-cols-4 gap-4 mb-8">
     <div className="text-center">
-      <div className="text-2xl font-bold text-blue-600">3,622</div>
+      <div className="text-2xl font-bold text-blue-600">3,624</div>
       <div className="text-sm text-gray-600">Documents Served</div>
     </div>
     <div className="text-center">
-      <div className="text-2xl font-bold text-green-600">1,127</div>
+      <div className="text-2xl font-bold text-green-600">1,128</div>
       <div className="text-sm text-gray-600">Happy Clients</div>
     </div>
     <div className="text-center">
-      <div className="text-2xl font-bold text-purple-600">18 minutes</div>
+      <div className="text-2xl font-bold text-purple-600">12 minutes</div>
       <div className="text-sm text-gray-600">Avg Response</div>
     </div>
     <div className="text-center">
-      <div className="text-2xl font-bold text-orange-600">2</div>
+      <div className="text-2xl font-bold text-orange-600">4</div>
       <div className="text-sm text-gray-600">Available Now</div>
     </div>
   </div>
