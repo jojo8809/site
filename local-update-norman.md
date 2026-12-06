@@ -1,6 +1,6 @@
 # Fresh Local Update: Norman Process Serving
 
-**Updated: December 05, 2026 at 05:37 PM**
+**Updated: December 06, 2026 at 05:34 PM**
 
 ## Current Status in Norman:
 - ✅ Process servers available now
@@ -10,7 +10,7 @@
 
 ## Today's Norman Activity:
 - 14 documents served this morning
-- 2 same-day requests completed
-- 8 new client consultations
+- 7 same-day requests completed
+- 6 new client consultations
 
 **Need process serving in Norman? Call/text (539) 367-6832**
