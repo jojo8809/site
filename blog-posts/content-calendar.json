@@ -1,212 +1,212 @@
 [
   {
-    "date": "2026-12-11",
-    "template": "informational",
-    "topic": "Court Paper Service",
-    "keyword": "small claims process server owasso",
-    "title": "Everything You Need to Know About {TOPIC}"
-  },
-  {
     "date": "2026-12-12",
-    "template": "howto",
-    "topic": "Process Serving",
-    "keyword": "legal papers served collinsville oklahoma",
-    "title": "How to {ACTION} in {LOCATION}"
+    "template": "local",
+    "topic": "Bankruptcy Papers Service",
+    "keyword": "bankruptcy papers delivery sand springs",
+    "title": "Bankruptcy Papers Service in {CITY}, {STATE}"
   },
   {
     "date": "2026-12-13",
-    "template": "howto",
-    "topic": "Restraining Order Service",
-    "keyword": "weekend process serving tulsa county",
-    "title": "How to {ACTION} in {LOCATION}"
-  },
-  {
-    "date": "2026-12-14",
-    "template": "howto",
-    "topic": "Summons Service",
-    "keyword": "insured legal document delivery tulsa",
-    "title": "How to {ACTION} in {LOCATION}"
-  },
-  {
-    "date": "2026-12-15",
     "template": "informational",
-    "topic": "Small Claims Service",
+    "topic": "Restraining Order Service",
     "keyword": "bankruptcy papers delivery sand springs",
     "title": "Everything You Need to Know About {TOPIC}"
   },
   {
+    "date": "2026-12-14",
+    "template": "informational",
+    "topic": "Small Claims Service",
+    "keyword": "legal papers served collinsville oklahoma",
+    "title": "Everything You Need to Know About {TOPIC}"
+  },
+  {
+    "date": "2026-12-15",
+    "template": "local",
+    "topic": "Small Claims Service",
+    "keyword": "professional process server broken arrow",
+    "title": "Small Claims Service in {CITY}, {STATE}"
+  },
+  {
     "date": "2026-12-16",
     "template": "local",
-    "topic": "Legal Document Delivery",
-    "keyword": "professional process server broken arrow",
-    "title": "Legal Document Delivery in {CITY}, {STATE}"
+    "topic": "Small Claims Service",
+    "keyword": "process serving cost tulsa county",
+    "title": "Small Claims Service in {CITY}, {STATE}"
   },
   {
     "date": "2026-12-17",
-    "template": "informational",
-    "topic": "Small Claims Service",
-    "keyword": "court document delivery sapulpa oklahoma",
-    "title": "Everything You Need to Know About {TOPIC}"
+    "template": "howto",
+    "topic": "Restraining Order Service",
+    "keyword": "small claims process server owasso",
+    "title": "How to {ACTION} in {LOCATION}"
   },
   {
     "date": "2026-12-18",
     "template": "informational",
-    "topic": "Summons Service",
-    "keyword": "fastest process server tulsa oklahoma",
+    "topic": "Legal Document Delivery",
+    "keyword": "emergency process server tulsa oklahoma",
     "title": "Everything You Need to Know About {TOPIC}"
   },
   {
     "date": "2026-12-19",
-    "template": "local",
-    "topic": "Eviction Notice Delivery",
-    "keyword": "affordable process serving tulsa county",
-    "title": "Eviction Notice Delivery in {CITY}, {STATE}"
-  },
-  {
-    "date": "2026-12-20",
-    "template": "howto",
-    "topic": "Eviction Notice Delivery",
-    "keyword": "summons service jenks oklahoma",
-    "title": "How to {ACTION} in {LOCATION}"
-  },
-  {
-    "date": "2026-12-21",
-    "template": "local",
-    "topic": "Bankruptcy Papers Service",
-    "keyword": "divorce papers service tulsa rush",
-    "title": "Bankruptcy Papers Service in {CITY}, {STATE}"
-  },
-  {
-    "date": "2026-12-22",
-    "template": "local",
-    "topic": "Subpoena Delivery",
-    "keyword": "affordable process serving tulsa county",
-    "title": "Subpoena Delivery in {CITY}, {STATE}"
-  },
-  {
-    "date": "2026-12-23",
-    "template": "local",
-    "topic": "Process Serving",
-    "keyword": "bonded process server sapulpa oklahoma",
-    "title": "Process Serving in {CITY}, {STATE}"
-  },
-  {
-    "date": "2026-12-24",
-    "template": "local",
-    "topic": "Small Claims Service",
-    "keyword": "fastest process server tulsa oklahoma",
-    "title": "Small Claims Service in {CITY}, {STATE}"
-  },
-  {
-    "date": "2026-12-25",
-    "template": "local",
-    "topic": "Subpoena Delivery",
-    "keyword": "restraining order service tulsa county",
-    "title": "Subpoena Delivery in {CITY}, {STATE}"
-  },
-  {
-    "date": "2026-12-26",
     "template": "informational",
-    "topic": "Small Claims Service",
+    "topic": "Process Serving",
     "keyword": "experienced process server owasso oklahoma",
     "title": "Everything You Need to Know About {TOPIC}"
   },
   {
-    "date": "2026-12-27",
+    "date": "2026-12-20",
+    "template": "howto",
+    "topic": "Subpoena Delivery",
+    "keyword": "professional process server broken arrow",
+    "title": "How to {ACTION} in {LOCATION}"
+  },
+  {
+    "date": "2026-12-21",
+    "template": "comparison",
+    "topic": "Eviction Notice Delivery",
+    "keyword": "small claims process server owasso",
+    "title": "{OPTION1} vs {OPTION2}: Which is Better?"
+  },
+  {
+    "date": "2026-12-22",
     "template": "local",
-    "topic": "Small Claims Service",
-    "keyword": "court document delivery sapulpa oklahoma",
-    "title": "Small Claims Service in {CITY}, {STATE}"
+    "topic": "Summons Service",
+    "keyword": "affordable process serving tulsa county",
+    "title": "Summons Service in {CITY}, {STATE}"
+  },
+  {
+    "date": "2026-12-23",
+    "template": "howto",
+    "topic": "Summons Service",
+    "keyword": "bankruptcy papers delivery sand springs",
+    "title": "How to {ACTION} in {LOCATION}"
+  },
+  {
+    "date": "2026-12-24",
+    "template": "comparison",
+    "topic": "Bankruptcy Papers Service",
+    "keyword": "weekend process serving tulsa county",
+    "title": "{OPTION1} vs {OPTION2}: Which is Better?"
+  },
+  {
+    "date": "2026-12-25",
+    "template": "local",
+    "topic": "Summons Service",
+    "keyword": "bonded process server sapulpa oklahoma",
+    "title": "Summons Service in {CITY}, {STATE}"
+  },
+  {
+    "date": "2026-12-26",
+    "template": "howto",
+    "topic": "Process Serving",
+    "keyword": "divorce papers service tulsa rush",
+    "title": "How to {ACTION} in {LOCATION}"
+  },
+  {
+    "date": "2026-12-27",
+    "template": "informational",
+    "topic": "Court Paper Service",
+    "keyword": "insured legal document delivery tulsa",
+    "title": "Everything You Need to Know About {TOPIC}"
   },
   {
     "date": "2026-12-28",
     "template": "local",
-    "topic": "Subpoena Delivery",
-    "keyword": "legal papers served collinsville oklahoma",
-    "title": "Subpoena Delivery in {CITY}, {STATE}"
+    "topic": "Bankruptcy Papers Service",
+    "keyword": "bankruptcy papers delivery sand springs",
+    "title": "Bankruptcy Papers Service in {CITY}, {STATE}"
   },
   {
     "date": "2026-12-29",
-    "template": "howto",
-    "topic": "Subpoena Delivery",
-    "keyword": "subpoena delivery glenpool tulsa",
-    "title": "How to {ACTION} in {LOCATION}"
+    "template": "local",
+    "topic": "Bankruptcy Papers Service",
+    "keyword": "emergency process server tulsa oklahoma",
+    "title": "Bankruptcy Papers Service in {CITY}, {STATE}"
   },
   {
     "date": "2026-12-30",
-    "template": "local",
-    "topic": "Eviction Notice Delivery",
-    "keyword": "divorce papers service tulsa rush",
-    "title": "Eviction Notice Delivery in {CITY}, {STATE}"
+    "template": "comparison",
+    "topic": "Subpoena Delivery",
+    "keyword": "eviction notice delivery bixby oklahoma",
+    "title": "{OPTION1} vs {OPTION2}: Which is Better?"
   },
   {
     "date": "2026-12-31",
     "template": "howto",
-    "topic": "Restraining Order Service",
-    "keyword": "affordable process serving tulsa county",
+    "topic": "Divorce Papers Service",
+    "keyword": "restraining order service tulsa county",
     "title": "How to {ACTION} in {LOCATION}"
   },
   {
     "date": "2027-01-01",
-    "template": "informational",
-    "topic": "Subpoena Delivery",
-    "keyword": "process serving cost tulsa county",
-    "title": "Everything You Need to Know About {TOPIC}"
+    "template": "comparison",
+    "topic": "Eviction Notice Delivery",
+    "keyword": "affordable process serving tulsa county",
+    "title": "{OPTION1} vs {OPTION2}: Which is Better?"
   },
   {
     "date": "2027-01-02",
-    "template": "local",
+    "template": "informational",
     "topic": "Court Paper Service",
-    "keyword": "court document delivery sapulpa oklahoma",
-    "title": "Court Paper Service in {CITY}, {STATE}"
+    "keyword": "divorce papers service tulsa rush",
+    "title": "Everything You Need to Know About {TOPIC}"
   },
   {
     "date": "2027-01-03",
-    "template": "local",
-    "topic": "Divorce Papers Service",
-    "keyword": "bonded process server sapulpa oklahoma",
-    "title": "Divorce Papers Service in {CITY}, {STATE}"
+    "template": "howto",
+    "topic": "Legal Document Delivery",
+    "keyword": "professional process server broken arrow",
+    "title": "How to {ACTION} in {LOCATION}"
   },
   {
     "date": "2027-01-04",
-    "template": "informational",
-    "topic": "Divorce Papers Service",
-    "keyword": "professional process server broken arrow",
-    "title": "Everything You Need to Know About {TOPIC}"
+    "template": "howto",
+    "topic": "Legal Document Delivery",
+    "keyword": "fastest process server tulsa oklahoma",
+    "title": "How to {ACTION} in {LOCATION}"
   },
   {
     "date": "2027-01-05",
     "template": "comparison",
-    "topic": "Subpoena Delivery",
-    "keyword": "insured legal document delivery tulsa",
+    "topic": "Divorce Papers Service",
+    "keyword": "weekend process serving tulsa county",
     "title": "{OPTION1} vs {OPTION2}: Which is Better?"
   },
   {
     "date": "2027-01-06",
     "template": "local",
-    "topic": "Court Paper Service",
-    "keyword": "subpoena delivery glenpool tulsa",
-    "title": "Court Paper Service in {CITY}, {STATE}"
+    "topic": "Divorce Papers Service",
+    "keyword": "affordable process serving tulsa county",
+    "title": "Divorce Papers Service in {CITY}, {STATE}"
   },
   {
     "date": "2027-01-07",
     "template": "comparison",
-    "topic": "Summons Service",
-    "keyword": "bonded process server sapulpa oklahoma",
+    "topic": "Small Claims Service",
+    "keyword": "small claims process server owasso",
     "title": "{OPTION1} vs {OPTION2}: Which is Better?"
   },
   {
     "date": "2027-01-08",
-    "template": "local",
-    "topic": "Legal Document Delivery",
-    "keyword": "subpoena delivery glenpool tulsa",
-    "title": "Legal Document Delivery in {CITY}, {STATE}"
+    "template": "comparison",
+    "topic": "Restraining Order Service",
+    "keyword": "small claims process server owasso",
+    "title": "{OPTION1} vs {OPTION2}: Which is Better?"
   },
   {
     "date": "2027-01-09",
-    "template": "comparison",
-    "topic": "Process Serving",
-    "keyword": "restraining order service tulsa county",
-    "title": "{OPTION1} vs {OPTION2}: Which is Better?"
+    "template": "informational",
+    "topic": "Legal Document Delivery",
+    "keyword": "court document delivery sapulpa oklahoma",
+    "title": "Everything You Need to Know About {TOPIC}"
+  },
+  {
+    "date": "2027-01-10",
+    "template": "informational",
+    "topic": "Summons Service",
+    "keyword": "eviction notice delivery bixby oklahoma",
+    "title": "Everything You Need to Know About {TOPIC}"
   }
 ]
