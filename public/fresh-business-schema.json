@@ -3,7 +3,7 @@
   "@type": "LocalBusiness",
   "name": "Just Legal Solutions",
   "url": "https://justlegalsolutions.org",
-  "dateModified": "2026-12-12T02:00:01.633Z",
+  "dateModified": "2026-12-13T00:46:13.395Z",
   "description": "Professional process serving in Oklahoma. 24/7 emergency process serving - urgent documents served overnight!",
   "aggregateRating": {
     "@type": "AggregateRating",
@@ -15,7 +15,7 @@
     {
       "@type": "Service",
       "name": "Same-Day Process Serving",
-      "description": "Urgent document delivery available now. Current response time: 18 minutes",
+      "description": "Urgent document delivery available now. Current response time: 15 minutes",
       "offers": {
         "@type": "Offer",
         "availability": "https://schema.org/InStock"
