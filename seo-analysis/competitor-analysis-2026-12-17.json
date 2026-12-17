@@ -2,7 +2,7 @@
   {
     "name": "TulsaProcessServers.com",
     "url": "https://tulsaprocessservers.com",
-    "error": "Client network socket disconnected before secure TLS connection was established",
+    "error": "read ECONNRESET",
     "score": 0
   },
   {
@@ -20,7 +20,7 @@
   {
     "name": "ProcessServerDirectory.com",
     "url": "https://processserverdirectory.com",
-    "timestamp": "2026-12-17T04:45:59.057Z",
+    "timestamp": "2026-12-17T17:42:15.598Z",
     "factors": {
       "keywords": {
         "score": 0,
@@ -49,7 +49,7 @@
   {
     "name": "ServeNow.com",
     "url": "https://servenow.com",
-    "timestamp": "2026-12-17T04:46:01.140Z",
+    "timestamp": "2026-12-17T17:42:17.798Z",
     "factors": {
       "titleTag": {
         "content": "301 Moved Permanently",
