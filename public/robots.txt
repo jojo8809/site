@@ -46,27 +46,3 @@ Crawl-delay: 1
 Sitemap: https://justlegalsolutions.org/sitemap.xml
 Sitemap: https://justlegalsolutions.org/sitemap-images.xml
 Sitemap: https://justlegalsolutions.org/sitemap-news.xml
-
-# Voice Search Optimization - Sat Dec 19 19:29:28 UTC 2026
-# Optimized for Alexa, Google Assistant, Siri
-
-# AI Search Optimization - Sat Dec 19 20:58:55 UTC 2026
-User-agent: ChatGPT-User
-Allow: /
-User-agent: Claude-Web
-Allow: /
-
-# Weekend Evening Blitz - 2026-12-19 21:53:29
-# Active weekend optimization for urgent services
-
-# Emerging AI Platform Ready - Sat Dec 19 22:37:22 UTC 2026
-# Future-proofed for next-gen AI systems
-
-# AI Assistant Integration - Sat Dec 19 22:39:13 UTC 2026
-# Optimized for ChatGPT, Alexa, Google Assistant
-
-# Emerging AI Platform Ready - Sun Dec 20 02:39:32 UTC 2026
-# Future-proofed for next-gen AI systems
-
-# AI Assistant Integration - Sun Dec 20 02:52:01 UTC 2026
-# Optimized for ChatGPT, Alexa, Google Assistant
