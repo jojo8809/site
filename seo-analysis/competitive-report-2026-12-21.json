@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-12-21T04:05:00.382Z",
+  "timestamp": "2026-12-21T20:51:37.041Z",
   "competitorCount": 5,
-  "averageScore": 2,
+  "averageScore": 3,
   "topCompetitor": {
     "name": "ServeNow.com",
     "url": "https://servenow.com",
-    "timestamp": "2026-12-21T04:04:58.380Z",
+    "timestamp": "2026-12-21T20:51:35.038Z",
     "factors": {
       "titleTag": {
         "content": "301 Moved Permanently",
@@ -43,21 +43,21 @@
     ]
   },
   "weakestCompetitor": {
-    "name": "TulsaProcessServers.com",
-    "url": "https://tulsaprocessservers.com",
-    "timestamp": "2026-12-21T04:02:33.809Z",
+    "name": "ProcessServerDirectory.com",
+    "url": "https://processserverdirectory.com",
+    "timestamp": "2026-12-21T20:51:32.915Z",
     "factors": {
       "keywords": {
         "score": 0,
         "density": {
-          "process server tulsa": "0.00",
-          "legal document delivery": "0.00",
-          "tulsa county process serving": "0.00"
+          "find process server": "0.00",
+          "hire process server": "0.00",
+          "local process serving": "0.00"
         }
       },
       "contentLength": {
         "score": 10,
-        "wordCount": 1
+        "wordCount": 2
       },
       "schema": {
         "score": 0,
@@ -72,7 +72,6 @@
     ]
   },
   "opportunities": [
-    "TulsaProcessServers.com has weak SEO (1/100)",
     "ProcessServerDirectory.com has weak SEO (1/100)",
     "ServeNow.com has weak SEO (5/100)"
   ],
