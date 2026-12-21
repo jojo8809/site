@@ -68,3 +68,9 @@ Allow: /
 
 # Local Events Awareness - Mon Dec 21 13:59:34 UTC 2026
 # Active in Tulsa legal community
+
+# AI Search Optimization - Mon Dec 21 14:34:22 UTC 2026
+User-agent: ChatGPT-User
+Allow: /
+User-agent: Claude-Web
+Allow: /
