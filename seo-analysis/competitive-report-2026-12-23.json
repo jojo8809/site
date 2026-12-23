@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-12-23T04:54:32.596Z",
+  "timestamp": "2026-12-23T18:42:59.863Z",
   "competitorCount": 5,
   "averageScore": 3,
   "topCompetitor": {
     "name": "ServeNow.com",
     "url": "https://servenow.com",
-    "timestamp": "2026-12-23T04:54:30.594Z",
+    "timestamp": "2026-12-23T18:42:57.860Z",
     "factors": {
       "titleTag": {
         "content": "301 Moved Permanently",
@@ -45,7 +45,7 @@
   "weakestCompetitor": {
     "name": "ProcessServerDirectory.com",
     "url": "https://processserverdirectory.com",
-    "timestamp": "2026-12-23T04:54:28.458Z",
+    "timestamp": "2026-12-23T18:42:55.733Z",
     "factors": {
       "keywords": {
         "score": 0,
