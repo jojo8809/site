@@ -68,3 +68,6 @@ User-agent: ChatGPT-User
 Allow: /
 User-agent: Claude-Web
 Allow: /
+
+# AI Assistant Integration - Thu Dec 24 15:15:13 UTC 2026
+# Optimized for ChatGPT, Alexa, Google Assistant
