@@ -65,3 +65,9 @@ Allow: /
 # AI Assistant Integration - Fri Dec 25 11:15:34 UTC 2026
 # Optimized for ChatGPT, Alexa, Google Assistant
 # Last updated: Fri Dec 25 12:46:54 UTC 2026
+
+# AI Search Optimization - Fri Dec 25 13:17:35 UTC 2026
+User-agent: ChatGPT-User
+Allow: /
+User-agent: Claude-Web
+Allow: /
