@@ -3,19 +3,19 @@
   "@type": "LocalBusiness",
   "name": "Just Legal Solutions",
   "url": "https://justlegalsolutions.org",
-  "dateModified": "2026-12-25T16:08:45.823Z",
+  "dateModified": "2026-12-26T15:25:55.081Z",
   "description": "Professional process serving in Oklahoma. Afternoon rush service - same-day delivery still possible!",
   "aggregateRating": {
     "@type": "AggregateRating",
     "ratingValue": 4.9,
-    "reviewCount": 162
+    "reviewCount": 163
   },
   "openingHours": "Mo-Fr 08:00-18:00",
   "availableService": [
     {
       "@type": "Service",
       "name": "Same-Day Process Serving",
-      "description": "Urgent document delivery available now. Current response time: 15 minutes",
+      "description": "Urgent document delivery available now. Current response time: 14 minutes",
       "offers": {
         "@type": "Offer",
         "availability": "https://schema.org/InStock"
