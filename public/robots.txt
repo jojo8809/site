@@ -49,3 +49,9 @@ Sitemap: https://justlegalsolutions.org/sitemap-news.xml
 
 # Voice Search Optimization - Fri Jan  1 05:19:13 UTC 2027
 # Optimized for Alexa, Google Assistant, Siri
+
+# AI Search Optimization - Fri Jan  1 05:52:56 UTC 2027
+User-agent: ChatGPT-User
+Allow: /
+User-agent: Claude-Web
+Allow: /
